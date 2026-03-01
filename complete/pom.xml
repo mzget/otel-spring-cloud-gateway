@@ -6,7 +6,7 @@
 	<parent>
 		<groupId>org.springframework.boot</groupId>
 		<artifactId>spring-boot-starter-parent</artifactId>
-		<version>3.3.0</version>
+		<version>4.0.3</version>
 		<relativePath /> <!-- lookup parent from repository -->
 	</parent>
 	<groupId>com.example</groupId>
@@ -16,12 +16,12 @@
 	<description>Demo project for Spring Boot</description>
 	<properties>
 		<java.version>17</java.version>
-		<spring-cloud.version>2023.0.2</spring-cloud.version>
+		<spring-cloud.version>2025.1.1</spring-cloud.version>
 
 		<!-- Define OpenTelemetry version.
              Check for the latest stable version on Maven Central.
              This should align with your OpenTelemetry Java Agent version if you're using one. -->
-		<opentelemetry.version>1.50.0</opentelemetry.version>
+		<opentelemetry.version>1.59.0</opentelemetry.version>
 	</properties>
 
 	<dependencyManagement>
